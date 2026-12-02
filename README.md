@@ -1,4 +1,4 @@
-<img src="https://github.com/grt-pretender/advent-of-code/blob/master/winter_forest.jpg" alt="Alt Text" width="450" height="350">
+<img src="https://github.com/grt-pretender/advent-of-code/blob/master/christmas_cane.jpg" alt="Alt Text" width="400" height="300">
 
 My solutions to Advent of Code puzzles using Rust or Go
 
