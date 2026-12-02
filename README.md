@@ -1,4 +1,6 @@
-Solutions to AoC puzzles using Rust, Python or Go
+<img src="https://github.com/grt-pretender/advent-of-code/blob/master/winter_forest.jpg" alt="Alt Text" width="450" height="350">
+
+My solutions to Advent of Code puzzles using Rust or Go
 
 [Go to Advent of code site](https://adventofcode.com/)
 
