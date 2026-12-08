@@ -21,7 +21,7 @@ Starting at a red waypoint, what distance would the rearranged program cause the
 
 use std::fs;
 fn main() {
-    let source: String = fs::read_to_string("C:\\Users\\Dasha Mashkova\\Desktop\\!Programming\\Algos\\advent-of-code\\Advent of Code 2026\\input\\input_day_2.txt").unwrap();
+    let source: String = fs::read_to_string("INSERT YOUR FILE PATH.txt").unwrap();
     let data: Vec<_> = source.trim().chars().collect();
 
     let mut current_index = 0;
