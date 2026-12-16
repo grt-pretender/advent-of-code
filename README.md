@@ -2,6 +2,9 @@
 
 My solutions to Advent of Code puzzles using Rust or Go
 
+- Rust - days 1, 2
+- Go - days 3, 8
+
 [Go to Advent of code site](https://adventofcode.com/)
 
 <!--
